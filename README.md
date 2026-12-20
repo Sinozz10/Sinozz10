@@ -25,11 +25,12 @@ Computer Engineering student (AI track) at Alexandria University, graduating Jun
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Astrolabe](https://github.com/Sinozz10/Astrolabe)** | RAG system for querying GitHub codebases in natural language; tree-sitter parsing across 9 languages, Chroma vector store, LlamaIndex retrieval | FastAPI, LlamaIndex, ChromaDB, tree-sitter |
-| **[Quantum-Computing](https://github.com/Sinozz10/Quantum-Computing)** | Qiskit notebooks working through quantum circuits and algorithms | Python, Qiskit |
-| **[MiniShell-OS](https://github.com/Sinozz10/MiniShell-OS)** | Unix shell in C++: tokenizing, fork/exec, pipes, redirection, job signals | C++, POSIX |
-| **[Skill-Forge-GUI](https://github.com/Sinozz10/Skill-Forge-GUI)** | Desktop application built on an OOP design, with a separate UML design repo | Java |
-| **[Data-Structures-using-C](https://github.com/Sinozz10/Data-Structures-using-C)** | Core data structures implemented from scratch | C |
+| **[Astrolabe](https://github.com/Sinozz10/Astrolabe)** | Codebase explorer that ingests any GitHub repo and answers questions about it: language-aware chunking with tree-sitter, embeddings in ChromaDB, semantic search, auto-generated docs, and GitHub OAuth so private repos clone under the user's own token | FastAPI, LlamaIndex, ChromaDB, tree-sitter, React, Docker |
+| **[Order Processing System](https://github.com/Sinozz10/Order-Processing-System)** | Online bookstore with a customer storefront and admin back office. Business rules live in the database: CHECK constraints and triggers raise publisher orders when stock crosses its reorder threshold and replenish on confirmation, so restocking needs no application code; checkout locks cart rows to prevent overselling | MySQL 8, FastAPI, Docker Compose, JWT/Argon2 |
+| **[Skill Forge](https://github.com/Sinozz10/Skill-Forge-GUI)** | Learning management system with Admin, Instructor and Student roles; course approval workflow, quiz analytics and per-course performance charts, persisted to JSON. [UML design](https://github.com/Sinozz10/SkillForge-UML-Design) in a companion repo | Java Swing, JSON |
+| **[Sudoku Solver & Verifier](https://github.com/Sinozz10/Sudoku-Solution-Verifier)** | Playable Sudoku with puzzle generation from valid solutions, live verification, undo history, save/resume, and a parallel solver | Java, concurrency |
+| **[MiniShell](https://github.com/Sinozz10/MiniShell-OS)** | Unix shell written from scratch: fork/exec, multi-stage pipelines, I/O redirection, signal handling, and guards against empty pipe segments | C++, POSIX |
+| **[Quantum Computing](https://github.com/Sinozz10/Quantum-Computing)** | Qiskit notebooks on quantum circuits and algorithms; final project computes determinants of large matrices quantum-mechanically | Python, Qiskit |
 
 ---
 
@@ -41,8 +42,9 @@ Computer Engineering student (AI track) at Alexandria University, graduating Jun
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat&logo=qiskit&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat&logo=qiskit&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
 
 **ML & Data** &nbsp;
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
@@ -54,12 +56,11 @@ Computer Engineering student (AI track) at Alexandria University, graduating Jun
 
 **Backend & Systems** &nbsp;
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat&logo=databricks&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
 
 <!-- Re-add these once there is public work backing them:
