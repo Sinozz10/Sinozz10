@@ -1,9 +1,9 @@
-<h1 align="center">Yassin Khaled</h1>
-<h3 align="center">Computer Engineering @ Alexandria University (AI track) | Computer Vision & Machine Learning</h3>
+<h1 align="center">Yassin Khaled Ibrahim</h1>
+<h3 align="center">Computer & Communication Engineering @ Alexandria University</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yassinkhaledd/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YassinKhaled911@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:ykhaled.25ibra@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.leetcode.com/sinoz10" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <a href="https://kaggle.com/sinoz10" target="_blank"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   <a href="https://codeforces.com/profile/sinozz-10" target="_blank"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
@@ -13,11 +13,11 @@
 
 ### About
 
-Computer Engineering student (AI track) at Alexandria University, graduating June 2028. Computer vision and machine learning are where I spend most of my time; the rest goes to backend and systems work.
+Computer Engineering student at Alexandria University, graduating June 2028. Computer vision and machine learning are where I spend most of my time; the rest goes to backend and systems work.
 
 - **Computer Vision Engineer & Operations Lead** — Titans Robotics MATE ROV Team.
 - **Microsoft Machine Learning Engineer Diploma (DEPI)**.
-- Open to freelance work and collaboration — **YassinKhaled911@gmail.com**
+- Open to freelance work and collaboration — **ykhaled.25ibra@gmail.com** || **es.yassin.khaled2023@alexu.edu.eg**
 
 ---
 
