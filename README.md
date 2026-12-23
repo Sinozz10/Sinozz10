@@ -15,8 +15,8 @@
 
 Computer Engineering student at Alexandria University, graduating June 2028. Computer vision and machine learning are where I spend most of my time; the rest goes to backend and systems work.
 
-- **Computer Vision Engineer & Operations Lead** — Titans Robotics MATE ROV Team.
-- **Microsoft Machine Learning Engineer Diploma (DEPI)**.
+- **Ex-Computer Vision Engineer & Operations Lead** — Titans Robotics MATE ROV Team.
+- **Ex-Microsoft Machine Learning Engineer Diploma (DEPI)**.
 - Open to freelance work and collaboration — **ykhaled.25ibra@gmail.com** || **es.yassin.khaled2023@alexu.edu.eg**
 
 ---
